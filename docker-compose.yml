@@ -1,0 +1,9 @@
+services:
+  deleterr:
+    image: 
+rfsbraz/deleterr
+:
+69a4fc1
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
