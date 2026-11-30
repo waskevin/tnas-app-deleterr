@@ -45,7 +45,6 @@ docker run -d --name deleterr --restart unless-stopped -e TZ=Asia/Shanghai rfsbr
 - 上游：https://github.com/rfsbraz/deleterr
 - 镜像：https://hub.docker.com/r/rfsbraz/deleterr
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
