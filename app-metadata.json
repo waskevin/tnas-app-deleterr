@@ -1,0 +1,12 @@
+{
+  "name": "Deleterr",
+  "source": "https://github.com/rfsbraz/deleterr",
+  "docker_image": "rfsbraz/deleterr:69a4fc1",
+  "version": "69a4fc1",
+  "repository": "https://github.com/waskevin/tnas-app-deleterr",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "Deleterr is a self-hosted Plex media library cleanup scheduler that applies configurable watch-history, age, and availability rules; its YAML settings are persisted in /config."
+}
