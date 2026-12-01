@@ -4,3 +4,8 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+    volumes:
+      - deleterr_config:/config
+
+volumes:
+  deleterr_config:
